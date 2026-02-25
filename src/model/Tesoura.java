@@ -1,5 +1,5 @@
 package model;
-public class Tesoura extends Algoritmo {
+public class Tesoura implements Algoritmo {
 
     @Override
     public String executar(TipoJogada tipo) {

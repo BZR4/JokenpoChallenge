@@ -1,4 +1,5 @@
 package model;
-public abstract class Algoritmo {
-    public abstract String executar(TipoJogada tipo);
+
+public interface Algoritmo {
+    String executar(TipoJogada tipo);
 }

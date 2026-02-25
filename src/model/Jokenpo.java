@@ -9,7 +9,7 @@ public class Jokenpo {
     }
 
     public void jogar(TipoJogada tipo) {
-        algoritmo.executar(tipo);
+        System.out.println(algoritmo.executar(tipo));
     }
     
 }

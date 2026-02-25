@@ -19,7 +19,8 @@ public class App {
         TipoJogada jogadaComputador = TipoJogada.fromId(computador);
         System.out.println("O COMPUTADOR escolheu: " + computador);
 
-        Algoritmo algoritmo = new Papel();
+        Algoritmo algoritmo = AlgoritmoFactory
+                .criaAlgoritmo(TipoJogada.fromId(jogada));
 
         Jokenpo jokenpo = new Jokenpo();
         jokenpo.setAlgoritmo(algoritmo);
